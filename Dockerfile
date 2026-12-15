@@ -14,10 +14,6 @@ RUN git fetch --all --tags \
 RUN mkdir -p models/diffusion_models models/loras models/text_encoders models/vae \
     && wget -q -O models/diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors \
         "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors" \
-    && wget -q -O models/loras/minimax_h3_fl2v_turbo_silver_dareties_comfy_full_v3.1_frobenius.safetensors \
-        "https://huggingface.co/silveroxides/MiniMax-H3_tests/resolve/main/silver_official_releases/minimax_h3_fl2v_turbo_silver_dareties_comfy_full_v3.1_frobenius.safetensors" \
-    && wget -q -O models/loras/s3_raw_lora.safetensors \
-        "https://huggingface.co/SulphurAI/Sulphur-3/resolve/main/s3_raw_lora.safetensors" \
     && wget -q -O models/text_encoders/qwen3vl_32b_minimax_h3_int8_convrot.safetensors \
         "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/text_encoders/qwen3vl_32b_minimax_h3_int8_convrot.safetensors" \
     && wget -q -O models/vae/minimax_h3_audio_vae_fp32.safetensors \
